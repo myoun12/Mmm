@@ -5,7 +5,7 @@ module.exports.config = {
   name: "admin",
   version: "2.3.0",
   hasPermssion: 0,
-  credits: "乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐",
+  credits: "MYOUN SORKAR",
   description: "Show Owner Info as Text",
   commandCategory: "info",
   usages: "admin",
@@ -69,37 +69,24 @@ module.exports.run = async function ({ api, event }) {
 
   const time = moment().tz("Asia/Dhaka").format("hh:mm:ss A • DD/MM/YYYY");
 
-  const design = `👑 ${bold("KING_JUWEL")} 👑
+  const design = `👑 ${bold("MYOUN SORKAR")} 👑
 ━━━━━━━━━━━━━━
-👤 ${bold("IDENTITY")}
-🧑 Name ➺ ${bold("JUWEL")}
-🎭 Nick ➺ ${bold("MR JUWEL")}
+👤 ${bold("OWNER DETAILS")}
+🧑 Name ➺ ${bold("MYOUN SORKAR")}
 🚹 Gender ➺ ${bold("MALE")}
-🎂 Age ➺ ${bold("22+")}
-🎈 Birthday ➺ ${bold("APRIL 24")}
-🩸 Blood ➺ ${bold("A+")}
-📏 Height ➺ ${bold('5"6')}
-⚖️ Weight ➺ ${bold("54+")}
-🕌 Religion ➺ ${bold("ISLAM")}
-🏡 Address ➺ ${bold("RANGPUR")}
-━━━━━━━━━━━━━━
-💫 ${bold("ATTITUDE")}
-😈 Attitude ➺ ${bold("KING")}
-🎮 FreeFire ➺ ${bold("LOVER")}
-📚 Study ➺ ${bold("OFF")}
-💼 Work ➺ ${bold("CONTRACTION")}
 ❤️ Relation ➺ ${bold("SINGLE")}
+🔥 Age ➺ ${bold("19+")}
+🕌 Religion ➺ ${bold("ISLAM")}
+🎓 Education ➺ ${bold("3RD SEMESTER CIVIL DEPARTMENT")}
+💼 Job ➺ ${bold("TANKI MARA")}
+👑 Role ➺ ${bold("BOT OWNER")}
+🏡 Address ➺ ${bold("TANGAIL, BANGLADESH")}
 ━━━━━━━━━━━━━━
 🌐 ${bold("CONTACT")}
-📘 Messenger ➺ mrjuwel444
-📱 WhatsApp ➺ +8801943488192
-📸 Instagram ➺ mrjuwel_2025
-🎵 TikTok ➺ mrjuwel2025
-✈️ Telegram ➺ mrjuwel2025
-📧 Email ➺ mrjuwel315@gmail.com
+📘 Facebook ➺ https://www.facebook.com/profile.php?id=61596566650537
 ━━━━━━━━━━━━━━
 🕒 ${bold(time)}
-👑 ${bold("POWERED BY JUWEL")} 👑`;
+👑 ${bold("POWERED BY MYOUN SORKAR")} 👑`;
 
   return sendAndDelete(api, event, design);
 };
