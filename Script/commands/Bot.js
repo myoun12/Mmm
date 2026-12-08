@@ -1,5 +1,5 @@
 // ══════════════════════════════════════════════
-// Credit : 乛 M𝆠፝֟R ཐི༏ཋྀ JU𝆠፝֟W𝆠፝֟ELꜛཐི༏ཋྀ࿐
+// Credit : Myoun Chowdhury 
 // Script/commands/bot.js — bot on / bot off (শুধু ADMINBOT)
 // ══════════════════════════════════════════════
 module.exports.config = {
