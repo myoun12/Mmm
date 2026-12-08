@@ -8,7 +8,7 @@ module.exports.config = {
   credits: "MYOUN SORKAR",
   description: "Show Owner Info as Text",
   commandCategory: "info",
-  usages: "admin",
+  usages: "admin" "owner" "Owner",
   cooldowns: 5
 };
 
